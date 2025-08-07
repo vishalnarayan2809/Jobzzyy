@@ -10,7 +10,7 @@
 
 *An immersive, visually stunning job discovery platform that transforms the way users search and bookmark job opportunities*
 
-[Live Demo](#) • [Features](#features) • [Tech Stack](#tech-stack) • [Installation](#installation)
+[Live Demo](https://jobzyyy.netlify.app/) • [Features](#features) • [Tech Stack](#tech-stack) • [Installation](#installation)
 
 </div>
 
