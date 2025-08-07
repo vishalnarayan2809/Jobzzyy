@@ -1,0 +1,7 @@
+{
+  "scripts": {
+    "deploy:build": "npm run build",
+    "deploy:preview": "npm run build && npm run preview",
+    "deploy:check": "npm run lint && npm run build"
+  }
+}

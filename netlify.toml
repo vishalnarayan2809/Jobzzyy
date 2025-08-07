@@ -1,0 +1,15 @@
+# Netlify configuration
+[build]
+  publish = "dist"
+  command = "npm run build"
+  functions = "netlify/functions"
+
+# SPA redirect - ensures routing works for frontend routes
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Environment variables for serverless functions
+[functions]
+  node_bundler = "esbuild"
